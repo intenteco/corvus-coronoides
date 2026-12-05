@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "corvus-coronoides",
+  "domain": "biosphere",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/corvus-coronoides.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}

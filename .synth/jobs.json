@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-corvus-coronoides",
+      "kind": "compile",
+      "source": "source/corvus-coronoides.vibe",
+      "out": "dist/corvus-coronoides.hmc"
+    }
+  ]
+}

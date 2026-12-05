@@ -1,0 +1,39 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Corvus coronoides Vigors & Horsfield, 1827" ;
+    dwc:vernacularName "Australian Raven" ;
+    dwc:family "Corvidae" ;
+    dwc:order "Passeriformes" ;
+    dwc:taxonConceptID <https://biodiversity.org.au/afd/taxa/8117f68b-5460-4626-8400-e171464e08ad> ;
+    ecopunk:gbifUsageKey "2482524"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "1299405"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:adultHeightM "0.46"^^xsd:double ;
+    ecopunk:adultLengthM "0.52"^^xsd:double ;
+    ecopunk:adultMassKg "0.65"^^xsd:double ;
+    ecopunk:coreBodyTempC "40.6"^^xsd:double ;
+    ecopunk:basalMetabolicRateW "3.8"^^xsd:double ;
+    prov:wasDerivedFrom <https://biodiversity.org.au/afd/taxa/8117f68b-5460-4626-8400-e171464e08ad> .
+
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/corymbia-aparrerinja> .
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-camaldulensis> .
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-regnans> .
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/banksia-integrifolia> .
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/malus-domestica> .
+
+{
+    ?animal ecopunk:taxon <https://ecopunk.org/entity/taxa/corvus-coronoides> ;
+            ecopunk:grazesTarget ?plant .
+    ?plant ecopunk:taxon ?plantTaxon .
+    <https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canGrazeTaxon ?plantTaxon .
+} => {
+    ?animal ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/corvus-coronoides#morph_forage_graze_posture> .
+    ?plant ecopunk:receivesDefoliationImpulse "0.18"^^xsd:double .
+} .

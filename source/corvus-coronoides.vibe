@@ -1,0 +1,223 @@
+// Corvus coronoides (Australian Raven) (corvus-coronoides) — Contiguous Grounded 1:1 SI Zoological Embodiment
+requires [capability("capability.invoke")];
+
+let m_torso_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.15629,-0.10736],[0.01301,0.15886,-0.10832],[0.02404,0.16616,-0.11106],[0.03141,0.17710,-0.11516],[0.03400,0.19000,-0.12000],[0.03141,0.20290,-0.12484],[0.02404,0.21384,-0.12894],[0.01301,0.22114,-0.13168],[0.00000,0.22371,-0.13264],[-0.01301,0.22114,-0.13168],[-0.02404,0.21384,-0.12894],[-0.03141,0.20290,-0.12484],[-0.03400,0.19000,-0.12000],[-0.03141,0.17710,-0.11516],[-0.02404,0.16616,-0.11106],[-0.01301,0.15886,-0.10832]],[[0.00000,0.16195,-0.01823],[0.02143,0.16637,-0.01989],[0.03960,0.17895,-0.02461],[0.05174,0.19778,-0.03167],[0.05600,0.22000,-0.04000],[0.05174,0.24222,-0.04833],[0.03960,0.26105,-0.05539],[0.02143,0.27363,-0.06011],[0.00000,0.27805,-0.06177],[-0.02143,0.27363,-0.06011],[-0.03960,0.26105,-0.05539],[-0.05174,0.24222,-0.04833],[-0.05600,0.22000,-0.04000],[-0.05174,0.19778,-0.03167],[-0.03960,0.17895,-0.02461],[-0.02143,0.16637,-0.01989]],[[0.00000,0.18918,0.07041],[0.02296,0.19381,0.06810],[0.04243,0.20699,0.06150],[0.05543,0.22672,0.05164],[0.06000,0.25000,0.04000],[0.05543,0.27328,0.02836],[0.04243,0.29301,0.01850],[0.02296,0.30619,0.01190],[0.00000,0.31082,0.00959],[-0.02296,0.30619,0.01190],[-0.04243,0.29301,0.01850],[-0.05543,0.27328,0.02836],[-0.06000,0.25000,0.04000],[-0.05543,0.22672,0.05164],[-0.04243,0.20699,0.06150],[-0.02296,0.19381,0.06810]],[[0.00000,0.24673,0.12884],[0.01837,0.25003,0.12665],[0.03394,0.25941,0.12040],[0.04435,0.27344,0.11104],[0.04800,0.29000,0.10000],[0.04435,0.30656,0.08896],[0.03394,0.32059,0.07960],[0.01837,0.32997,0.07335],[0.00000,0.33327,0.07116],[-0.01837,0.32997,0.07335],[-0.03394,0.32059,0.07960],[-0.04435,0.30656,0.08896],[-0.04800,0.29000,0.10000],[-0.04435,0.27344,0.11104],[-0.03394,0.25941,0.12040],[-0.01837,0.25003,0.12665]]],interpolation:"cubic",samples:2,caps:true});
+let m_neck_head_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.25481,0.12319],[0.01760,0.25672,0.11990],[0.03253,0.26219,0.11054],[0.04250,0.27036,0.09653],[0.04600,0.28000,0.08000],[0.04250,0.28964,0.06347],[0.03253,0.29781,0.04946],[0.01760,0.30328,0.04010],[0.00000,0.30519,0.03681],[-0.01760,0.30328,0.04010],[-0.03253,0.29781,0.04946],[-0.04250,0.28964,0.06347],[-0.04600,0.28000,0.08000],[-0.04250,0.27036,0.09653],[-0.03253,0.26219,0.11054],[-0.01760,0.25672,0.11990]],[[0.00000,0.32032,0.15435],[0.01531,0.32182,0.15136],[0.02828,0.32609,0.14283],[0.03696,0.33247,0.13006],[0.04000,0.34000,0.11500],[0.03696,0.34753,0.09994],[0.02828,0.35391,0.08717],[0.01531,0.35818,0.07864],[0.00000,0.35968,0.07565],[-0.01531,0.35818,0.07864],[-0.02828,0.35391,0.08717],[-0.03696,0.34753,0.09994],[-0.04000,0.34000,0.11500],[-0.03696,0.33247,0.13006],[-0.02828,0.32609,0.14283],[-0.01531,0.32182,0.15136]],[[0.00000,0.37212,0.16853],[0.01339,0.37348,0.16598],[0.02475,0.37736,0.15871],[0.03234,0.38316,0.14783],[0.03500,0.39000,0.13500],[0.03234,0.39684,0.12217],[0.02475,0.40264,0.11129],[0.01339,0.40652,0.10402],[0.00000,0.40788,0.10147],[-0.01339,0.40652,0.10402],[-0.02475,0.40264,0.11129],[-0.03234,0.39684,0.12217],[-0.03500,0.39000,0.13500],[-0.03234,0.38316,0.14783],[-0.02475,0.37736,0.15871],[-0.01339,0.37348,0.16598]],[[0.00000,0.38157,0.16837],[0.01263,0.38412,0.16735],[0.02333,0.39136,0.16445],[0.03049,0.40221,0.16012],[0.03300,0.41500,0.15500],[0.03049,0.42779,0.14988],[0.02333,0.43864,0.14555],[0.01263,0.44588,0.14265],[0.00000,0.44843,0.14163],[-0.01263,0.44588,0.14265],[-0.02333,0.43864,0.14555],[-0.03049,0.42779,0.14988],[-0.03300,0.41500,0.15500],[-0.03049,0.40221,0.16012],[-0.02333,0.39136,0.16445],[-0.01263,0.38412,0.16735]],[[0.00000,0.38534,0.18089],[0.00880,0.38722,0.18120],[0.01626,0.39256,0.18209],[0.02125,0.40056,0.18343],[0.02300,0.41000,0.18500],[0.02125,0.41944,0.18657],[0.01626,0.42744,0.18791],[0.00880,0.43278,0.18880],[0.00000,0.43466,0.18911],[-0.00880,0.43278,0.18880],[-0.01626,0.42744,0.18791],[-0.02125,0.41944,0.18657],[-0.02300,0.41000,0.18500],[-0.02125,0.40056,0.18343],[-0.01626,0.39256,0.18209],[-0.00880,0.38722,0.18120]]],interpolation:"cubic",samples:2,caps:true});
+let m_hackles_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.35418,0.12472],[0.01300,0.35496,0.12784],[0.02252,0.35709,0.13636],[0.02600,0.36000,0.14800],[0.02252,0.36291,0.15964],[0.01300,0.36504,0.16816],[0.00000,0.36582,0.17128],[-0.01300,0.36504,0.16816],[-0.02252,0.36291,0.15964],[-0.02600,0.36000,0.14800],[-0.02252,0.35709,0.13636],[-0.01300,0.35496,0.12784]],[[0.00000,0.32224,0.12808],[0.01400,0.32194,0.13209],[0.02425,0.32112,0.14304],[0.02800,0.32000,0.15800],[0.02425,0.31888,0.17296],[0.01400,0.31806,0.18391],[0.00000,0.31776,0.18792],[-0.01400,0.31806,0.18391],[-0.02425,0.31888,0.17296],[-0.02800,0.32000,0.15800],[-0.02425,0.32112,0.14304],[-0.01400,0.32194,0.13209]],[[0.00000,0.28669,0.12529],[0.00900,0.28579,0.12753],[0.01559,0.28334,0.13364],[0.01800,0.28000,0.14200],[0.01559,0.27666,0.15036],[0.00900,0.27421,0.15647],[0.00000,0.27331,0.15871],[-0.00900,0.27421,0.15647],[-0.01559,0.27666,0.15036],[-0.01800,0.28000,0.14200],[-0.01559,0.28334,0.13364],[-0.00900,0.28579,0.12753]]],interpolation:"cubic",samples:2,caps:true});
+let m_bill_4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.38637,0.17627],[0.00800,0.38887,0.17677],[0.01386,0.39568,0.17814],[0.01600,0.40500,0.18000],[0.01386,0.41432,0.18186],[0.00800,0.42113,0.18323],[0.00000,0.42363,0.18373],[-0.00800,0.42113,0.18323],[-0.01386,0.41432,0.18186],[-0.01600,0.40500,0.18000],[-0.01386,0.39568,0.17814],[-0.00800,0.38887,0.17677]],[[0.00000,0.38541,0.21176],[0.00550,0.38710,0.21219],[0.00953,0.39171,0.21338],[0.01100,0.39800,0.21500],[0.00953,0.40429,0.21662],[0.00550,0.40890,0.21781],[0.00000,0.41059,0.21824],[-0.00550,0.40890,0.21781],[-0.00953,0.40429,0.21662],[-0.01100,0.39800,0.21500],[-0.00953,0.39171,0.21338],[-0.00550,0.38710,0.21219]],[[0.00000,0.38514,0.24508],[0.00125,0.38553,0.24520],[0.00217,0.38657,0.24554],[0.00250,0.38800,0.24600],[0.00217,0.38943,0.24646],[0.00125,0.39047,0.24680],[0.00000,0.39086,0.24692],[-0.00125,0.39047,0.24680],[-0.00217,0.38943,0.24646],[-0.00250,0.38800,0.24600],[-0.00217,0.38657,0.24554],[-0.00125,0.38553,0.24520]]],interpolation:"cubic",samples:2,caps:true});
+let m_tail_5 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.20486,-0.11594],[0.01700,0.20287,-0.11515],[0.02944,0.19743,-0.11297],[0.03400,0.19000,-0.11000],[0.02944,0.18257,-0.10703],[0.01700,0.17713,-0.10485],[0.00000,0.17514,-0.10406],[-0.01700,0.17713,-0.10485],[-0.02944,0.18257,-0.10703],[-0.03400,0.19000,-0.11000],[-0.02944,0.19743,-0.11297],[-0.01700,0.20287,-0.11515]],[[0.00000,0.15928,-0.21371],[0.02400,0.15804,-0.21322],[0.04157,0.15464,-0.21186],[0.04800,0.15000,-0.21000],[0.04157,0.14536,-0.20814],[0.02400,0.14196,-0.20678],[0.00000,0.14072,-0.20629],[-0.02400,0.14196,-0.20678],[-0.04157,0.14536,-0.20814],[-0.04800,0.15000,-0.21000],[-0.04157,0.15464,-0.21186],[-0.02400,0.15804,-0.21322]],[[0.00000,0.11464,-0.31186],[0.02800,0.11402,-0.31161],[0.04850,0.11232,-0.31093],[0.05600,0.11000,-0.31000],[0.04850,0.10768,-0.30907],[0.02800,0.10598,-0.30839],[0.00000,0.10536,-0.30814],[-0.02800,0.10598,-0.30839],[-0.04850,0.10768,-0.30907],[-0.05600,0.11000,-0.31000],[-0.04850,0.11232,-0.31093],[-0.02800,0.11402,-0.31161]]],interpolation:"cubic",samples:2,caps:true});
+let m_eye_left_6 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.02800,0.41000,0.16800],[-0.02579,0.41146,0.16977],[-0.02488,0.41500,0.17050],[-0.02579,0.41854,0.16977],[-0.02800,0.42000,0.16800],[-0.03021,0.41854,0.16623],[-0.03112,0.41500,0.16550],[-0.03021,0.41146,0.16623]],[[-0.03200,0.40950,0.17300],[-0.02882,0.41111,0.17300],[-0.02750,0.41500,0.17300],[-0.02882,0.41889,0.17300],[-0.03200,0.42050,0.17300],[-0.03518,0.41889,0.17300],[-0.03650,0.41500,0.17300],[-0.03518,0.41111,0.17300]],[[-0.02800,0.41100,0.17800],[-0.02634,0.41217,0.17667],[-0.02566,0.41500,0.17613],[-0.02634,0.41783,0.17667],[-0.02800,0.41900,0.17800],[-0.02966,0.41783,0.17933],[-0.03034,0.41500,0.17987],[-0.02966,0.41217,0.17933]]],interpolation:"cubic",samples:2,caps:true});
+let m_wing_left_7 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.05500,0.29972,0.04957],[-0.04707,0.29465,0.05068],[-0.04126,0.28163,0.05563],[-0.03914,0.26415,0.06309],[-0.04126,0.24690,0.07106],[-0.04707,0.23450,0.07741],[-0.05500,0.23028,0.08043],[-0.06293,0.23535,0.07932],[-0.06874,0.24837,0.07437],[-0.07086,0.26585,0.06691],[-0.06874,0.28310,0.05894],[-0.06293,0.29550,0.05259]],[[-0.06800,0.26918,-0.04377],[-0.05900,0.26331,-0.04115],[-0.05241,0.24717,-0.03419],[-0.05000,0.22510,-0.02477],[-0.05241,0.20300,-0.01541],[-0.05900,0.18679,-0.00863],[-0.06800,0.18082,-0.00623],[-0.07700,0.18669,-0.00885],[-0.08359,0.20283,-0.01581],[-0.08600,0.22490,-0.02523],[-0.08359,0.24700,-0.03459],[-0.07700,0.26321,-0.04137]],[[-0.05200,0.21177,-0.14710],[-0.04609,0.20789,-0.14450],[-0.04177,0.19653,-0.13935],[-0.04019,0.18075,-0.13303],[-0.04177,0.16476,-0.12725],[-0.04609,0.15286,-0.12354],[-0.05200,0.14823,-0.12290],[-0.05791,0.15211,-0.12550],[-0.06223,0.16347,-0.13065],[-0.06381,0.17925,-0.13697],[-0.06223,0.19524,-0.14275],[-0.05791,0.20714,-0.14646]],[[-0.02800,0.15633,-0.23896],[-0.02556,0.15499,-0.23791],[-0.02378,0.15098,-0.23608],[-0.02312,0.14536,-0.23396],[-0.02378,0.13965,-0.23211],[-0.02556,0.13537,-0.23105],[-0.02800,0.13367,-0.23104],[-0.03044,0.13501,-0.23209],[-0.03222,0.13902,-0.23392],[-0.03288,0.14464,-0.23604],[-0.03222,0.15035,-0.23789],[-0.03044,0.15463,-0.23895]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_left_8 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.03600,0.19031,-0.01841],[-0.02307,0.18896,-0.01401],[-0.01508,0.18611,-0.00235],[-0.01508,0.18283,0.01211],[-0.02307,0.18038,0.02386],[-0.03600,0.17969,0.02841],[-0.04893,0.18104,0.02401],[-0.05692,0.18389,0.01235],[-0.05692,0.18717,-0.00211],[-0.04893,0.18962,-0.01386]],[[-0.03800,0.11008,-0.02300],[-0.03212,0.10998,-0.02090],[-0.02849,0.10989,-0.01540],[-0.02849,0.10984,-0.00860],[-0.03212,0.10985,-0.00310],[-0.03800,0.10992,-0.00100],[-0.04388,0.11002,-0.00310],[-0.04751,0.11011,-0.00860],[-0.04751,0.11016,-0.01540],[-0.04388,0.11015,-0.02090]],[[-0.03800,0.04375,-0.00187],[-0.03447,0.04399,-0.00075],[-0.03229,0.04461,0.00219],[-0.03229,0.04539,0.00581],[-0.03447,0.04601,0.00875],[-0.03800,0.04625,0.00987],[-0.04153,0.04601,0.00875],[-0.04371,0.04539,0.00581],[-0.04371,0.04461,0.00219],[-0.04153,0.04399,-0.00075]],[[-0.03800,0.00606,0.00407],[-0.03447,0.00624,0.00521],[-0.03229,0.00671,0.00817],[-0.03229,0.00729,0.01183],[-0.03447,0.00776,0.01479],[-0.03800,0.00794,0.01593],[-0.04153,0.00776,0.01479],[-0.04371,0.00729,0.01183],[-0.04371,0.00671,0.00817],[-0.04153,0.00624,0.00521]]],interpolation:"cubic",samples:2,caps:true});
+let m_dig_left_0_9 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.03800,0.00001,0.00976],[-0.03510,0.00144,0.01101],[-0.03438,0.00480,0.01149],[-0.03639,0.00756,0.01085],[-0.03961,0.00764,0.00957],[-0.04162,0.00497,0.00861],[-0.04090,0.00158,0.00870]],[[-0.05284,0.00030,0.04706],[-0.05175,0.00084,0.04752],[-0.05148,0.00210,0.04771],[-0.05223,0.00313,0.04747],[-0.05344,0.00316,0.04699],[-0.05420,0.00217,0.04663],[-0.05393,0.00089,0.04666]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_left_1_10 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.03800,0.00000,0.00982],[-0.03487,0.00151,0.00989],[-0.03410,0.00489,0.01004],[-0.03626,0.00760,0.01017],[-0.03974,0.00760,0.01017],[-0.04190,0.00489,0.01004],[-0.04113,0.00151,0.00989]],[[-0.03800,0.00030,0.05793],[-0.03683,0.00087,0.05796],[-0.03654,0.00213,0.05802],[-0.03735,0.00315,0.05806],[-0.03865,0.00315,0.05806],[-0.03946,0.00213,0.05802],[-0.03917,0.00087,0.05796]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_left_2_11 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.03800,0.00001,0.00976],[-0.03510,0.00158,0.00870],[-0.03438,0.00497,0.00861],[-0.03639,0.00764,0.00957],[-0.03961,0.00756,0.01085],[-0.04162,0.00480,0.01149],[-0.04090,0.00144,0.01101]],[[-0.02316,0.00030,0.04706],[-0.02207,0.00089,0.04666],[-0.02180,0.00217,0.04663],[-0.02256,0.00316,0.04699],[-0.02377,0.00313,0.04747],[-0.02452,0.00210,0.04771],[-0.02425,0.00084,0.04752]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_left_3_12 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.03800,0.00799,0.00973],[-0.03487,0.00649,0.00983],[-0.03410,0.00311,0.01007],[-0.03626,0.00040,0.01025],[-0.03974,0.00040,0.01024],[-0.04190,0.00311,0.01005],[-0.04113,0.00649,0.00982]],[[-0.03795,0.00330,-0.02210],[-0.03678,0.00273,-0.02206],[-0.03649,0.00147,-0.02197],[-0.03730,0.00045,-0.02191],[-0.03860,0.00045,-0.02191],[-0.03941,0.00147,-0.02198],[-0.03912,0.00273,-0.02207]]],interpolation:"linear",samples:2,caps:true});
+let m_eye_right_13 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.02800,0.41000,0.16800],[0.03021,0.41146,0.16623],[0.03112,0.41500,0.16550],[0.03021,0.41854,0.16623],[0.02800,0.42000,0.16800],[0.02579,0.41854,0.16977],[0.02488,0.41500,0.17050],[0.02579,0.41146,0.16977]],[[0.03200,0.40950,0.17300],[0.03518,0.41111,0.17300],[0.03650,0.41500,0.17300],[0.03518,0.41889,0.17300],[0.03200,0.42050,0.17300],[0.02882,0.41889,0.17300],[0.02750,0.41500,0.17300],[0.02882,0.41111,0.17300]],[[0.02800,0.41100,0.17800],[0.02966,0.41217,0.17933],[0.03034,0.41500,0.17987],[0.02966,0.41783,0.17933],[0.02800,0.41900,0.17800],[0.02634,0.41783,0.17667],[0.02566,0.41500,0.17613],[0.02634,0.41217,0.17667]]],interpolation:"cubic",samples:2,caps:true});
+let m_wing_right_14 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.05500,0.29972,0.04957],[0.06293,0.29550,0.05259],[0.06874,0.28310,0.05894],[0.07086,0.26585,0.06691],[0.06874,0.24837,0.07437],[0.06293,0.23535,0.07932],[0.05500,0.23028,0.08043],[0.04707,0.23450,0.07741],[0.04126,0.24690,0.07106],[0.03914,0.26415,0.06309],[0.04126,0.28163,0.05563],[0.04707,0.29465,0.05068]],[[0.06800,0.26918,-0.04377],[0.07700,0.26321,-0.04137],[0.08359,0.24700,-0.03459],[0.08600,0.22490,-0.02523],[0.08359,0.20283,-0.01581],[0.07700,0.18669,-0.00885],[0.06800,0.18082,-0.00623],[0.05900,0.18679,-0.00863],[0.05241,0.20300,-0.01541],[0.05000,0.22510,-0.02477],[0.05241,0.24717,-0.03419],[0.05900,0.26331,-0.04115]],[[0.05200,0.21177,-0.14710],[0.05791,0.20714,-0.14646],[0.06223,0.19524,-0.14275],[0.06381,0.17925,-0.13697],[0.06223,0.16347,-0.13065],[0.05791,0.15211,-0.12550],[0.05200,0.14823,-0.12290],[0.04609,0.15286,-0.12354],[0.04177,0.16476,-0.12725],[0.04019,0.18075,-0.13303],[0.04177,0.19653,-0.13935],[0.04609,0.20789,-0.14450]],[[0.02800,0.15633,-0.23896],[0.03044,0.15463,-0.23895],[0.03222,0.15035,-0.23789],[0.03288,0.14464,-0.23604],[0.03222,0.13902,-0.23392],[0.03044,0.13501,-0.23209],[0.02800,0.13367,-0.23104],[0.02556,0.13537,-0.23105],[0.02378,0.13965,-0.23211],[0.02312,0.14536,-0.23396],[0.02378,0.15098,-0.23608],[0.02556,0.15499,-0.23791]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_right_15 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.03600,0.19031,-0.01841],[0.04893,0.18962,-0.01386],[0.05692,0.18717,-0.00211],[0.05692,0.18389,0.01235],[0.04893,0.18104,0.02401],[0.03600,0.17969,0.02841],[0.02307,0.18038,0.02386],[0.01508,0.18283,0.01211],[0.01508,0.18611,-0.00235],[0.02307,0.18896,-0.01401]],[[0.03800,0.11008,-0.02300],[0.04388,0.11015,-0.02090],[0.04751,0.11016,-0.01540],[0.04751,0.11011,-0.00860],[0.04388,0.11002,-0.00310],[0.03800,0.10992,-0.00100],[0.03212,0.10985,-0.00310],[0.02849,0.10984,-0.00860],[0.02849,0.10989,-0.01540],[0.03212,0.10998,-0.02090]],[[0.03800,0.04375,-0.00187],[0.04153,0.04399,-0.00075],[0.04371,0.04461,0.00219],[0.04371,0.04539,0.00581],[0.04153,0.04601,0.00875],[0.03800,0.04625,0.00987],[0.03447,0.04601,0.00875],[0.03229,0.04539,0.00581],[0.03229,0.04461,0.00219],[0.03447,0.04399,-0.00075]],[[0.03800,0.00606,0.00407],[0.04153,0.00624,0.00521],[0.04371,0.00671,0.00817],[0.04371,0.00729,0.01183],[0.04153,0.00776,0.01479],[0.03800,0.00794,0.01593],[0.03447,0.00776,0.01479],[0.03229,0.00729,0.01183],[0.03229,0.00671,0.00817],[0.03447,0.00624,0.00521]]],interpolation:"cubic",samples:2,caps:true});
+let m_dig_right_0_16 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.03800,0.00001,0.00976],[0.04090,0.00144,0.01101],[0.04162,0.00480,0.01149],[0.03961,0.00756,0.01085],[0.03639,0.00764,0.00957],[0.03438,0.00497,0.00861],[0.03510,0.00158,0.00870]],[[0.02316,0.00030,0.04706],[0.02425,0.00084,0.04752],[0.02452,0.00210,0.04771],[0.02377,0.00313,0.04747],[0.02256,0.00316,0.04699],[0.02180,0.00217,0.04663],[0.02207,0.00089,0.04666]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_right_1_17 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.03800,0.00000,0.00982],[0.04113,0.00151,0.00989],[0.04190,0.00489,0.01004],[0.03974,0.00760,0.01017],[0.03626,0.00760,0.01017],[0.03410,0.00489,0.01004],[0.03487,0.00151,0.00989]],[[0.03800,0.00030,0.05793],[0.03917,0.00087,0.05796],[0.03946,0.00213,0.05802],[0.03865,0.00315,0.05806],[0.03735,0.00315,0.05806],[0.03654,0.00213,0.05802],[0.03683,0.00087,0.05796]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_right_2_18 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.03800,0.00001,0.00976],[0.04090,0.00158,0.00870],[0.04162,0.00497,0.00861],[0.03961,0.00764,0.00957],[0.03639,0.00756,0.01085],[0.03438,0.00480,0.01149],[0.03510,0.00144,0.01101]],[[0.05284,0.00030,0.04706],[0.05393,0.00089,0.04666],[0.05420,0.00217,0.04663],[0.05344,0.00316,0.04699],[0.05223,0.00313,0.04747],[0.05148,0.00210,0.04771],[0.05175,0.00084,0.04752]]],interpolation:"linear",samples:2,caps:true});
+let m_dig_right_3_19 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.03800,0.00799,0.00973],[0.04113,0.00649,0.00983],[0.04190,0.00311,0.01007],[0.03974,0.00040,0.01025],[0.03626,0.00040,0.01024],[0.03410,0.00311,0.01005],[0.03487,0.00649,0.00982]],[[0.03805,0.00330,-0.02210],[0.03922,0.00273,-0.02206],[0.03951,0.00147,-0.02197],[0.03870,0.00045,-0.02191],[0.03740,0.00045,-0.02191],[0.03659,0.00147,-0.02198],[0.03688,0.00273,-0.02207]]],interpolation:"linear",samples:2,caps:true});
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Corvus coronoides (Australian Raven)",parts:[{key:"glossy_corvid_torso",mesh:m_torso_1,semantic_id:"UBERON:0002100#glossy_corvid_torso",color:[0.07000,0.08000,0.12000,1.00000],roughness:0.3,metallic:0.0,shading:"smooth"},{key:"hackle_neck_and_cranium",parent:"glossy_corvid_torso",mesh:m_neck_head_2,semantic_id:"UBERON:0000974#hackle_neck_and_cranium",color:[0.08000,0.09000,0.14000,1.00000],roughness:0.28,metallic:0.0,shading:"smooth"},{key:"lanceolate_throat_hackles",parent:"hackle_neck_and_cranium",mesh:m_hackles_3,semantic_id:"UBERON:0000022#lanceolate_throat_hackles",color:[0.06000,0.07000,0.11000,1.00000],roughness:0.32,metallic:0.0,shading:"smooth"},{key:"heavy_corvid_bill",parent:"hackle_neck_and_cranium",mesh:m_bill_4,semantic_id:"UBERON:0001869#heavy_corvid_bill",color:[0.05000,0.05000,0.06000,1.00000],roughness:0.26,metallic:0.0,shading:"smooth"},{key:"graduated_fan_tail",parent:"glossy_corvid_torso",mesh:m_tail_5,semantic_id:"UBERON:0011776#graduated_fan_tail",color:[0.06000,0.07000,0.10000,1.00000],roughness:0.32,metallic:0.0,shading:"smooth"},{key:"white_iris_eye_left",parent:"hackle_neck_and_cranium",mesh:m_eye_left_6,semantic_id:"UBERON:0000970#white_iris_eye_left",color:[0.90000,0.92000,0.94000,1.00000],roughness:0.15,metallic:0.0,shading:"smooth"},{key:"folded_primary_wing_left",parent:"glossy_corvid_torso",mesh:m_wing_left_7,semantic_id:"UBERON:0000023#folded_primary_wing_left",color:[0.07000,0.08000,0.13000,1.00000],roughness:0.28,metallic:0.0,shading:"smooth"},{key:"tarsometatarsus_left",parent:"glossy_corvid_torso",mesh:m_leg_left_8,semantic_id:"UBERON:0000978#tarsometatarsus_left",color:[0.08000,0.08000,0.09000,1.00000],roughness:0.44,metallic:0.0,shading:"smooth"},{key:"digit_left_0",parent:"tarsometatarsus_left",mesh:m_dig_left_0_9,semantic_id:"UBERON:0001466#digit_left_0",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_left_1",parent:"tarsometatarsus_left",mesh:m_dig_left_1_10,semantic_id:"UBERON:0001466#digit_left_1",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_left_2",parent:"tarsometatarsus_left",mesh:m_dig_left_2_11,semantic_id:"UBERON:0001466#digit_left_2",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_left_3",parent:"tarsometatarsus_left",mesh:m_dig_left_3_12,semantic_id:"UBERON:0001466#digit_left_3",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"white_iris_eye_right",parent:"hackle_neck_and_cranium",mesh:m_eye_right_13,semantic_id:"UBERON:0000970#white_iris_eye_right",color:[0.90000,0.92000,0.94000,1.00000],roughness:0.15,metallic:0.0,shading:"smooth"},{key:"folded_primary_wing_right",parent:"glossy_corvid_torso",mesh:m_wing_right_14,semantic_id:"UBERON:0000023#folded_primary_wing_right",color:[0.07000,0.08000,0.13000,1.00000],roughness:0.28,metallic:0.0,shading:"smooth"},{key:"tarsometatarsus_right",parent:"glossy_corvid_torso",mesh:m_leg_right_15,semantic_id:"UBERON:0000978#tarsometatarsus_right",color:[0.08000,0.08000,0.09000,1.00000],roughness:0.44,metallic:0.0,shading:"smooth"},{key:"digit_right_0",parent:"tarsometatarsus_right",mesh:m_dig_right_0_16,semantic_id:"UBERON:0001466#digit_right_0",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_right_1",parent:"tarsometatarsus_right",mesh:m_dig_right_1_17,semantic_id:"UBERON:0001466#digit_right_1",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_right_2",parent:"tarsometatarsus_right",mesh:m_dig_right_2_18,semantic_id:"UBERON:0001466#digit_right_2",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"},{key:"digit_right_3",parent:"tarsometatarsus_right",mesh:m_dig_right_3_19,semantic_id:"UBERON:0001466#digit_right_3",color:[0.07000,0.07000,0.08000,1.00000],roughness:0.42,metallic:0.0,shading:"smooth"}]});
+
+let call_t1 = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 840.0, sample_rate: 48000, frames: 24000, amplitude: 0.44 });
+let call_f1 = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: call_t1, mode: "bandpass", cutoff_hz: 966.0, q: 1.4, gain_db: 1.0 });
+let call_t2 = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 1420.0, sample_rate: 48000, frames: 24000, amplitude: 0.30 });
+let call_f2 = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: call_t2, mode: "bandpass", cutoff_hz: 1562.0, q: 1.6, gain_db: 0.5 });
+let call_mix = capability.invoke("hypermedia.acoustics.mix_tracks", {
+    tracks: [
+        { audio: call_f1, gain: 0.88, offset_seconds: 0.0, fade_in_seconds: 0.03, fade_out_seconds: 0.16 },
+        { audio: call_f2, gain: 0.72, offset_seconds: 0.05, fade_in_seconds: 0.04, fade_out_seconds: 0.18 }
+    ],
+    master_gain: 0.90
+});
+let fauna_call_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
+    audio: call_mix, bitrate: 96000, format: "qac",
+    species_id: "urn:qualia:taxon:corvus_coronoides", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
+});
+
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4800, max_error: 0.0039
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", {
+    mesh: frame_mesh, iterations: 4
+});
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", {
+    mesh: frame_mesh, uvs: unwrapped.uvs
+});
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 82896, tint: [0.090, 0.100, 0.140], contrast: 0.28, relief: 0.004,
+    bands: [28, 4], band_strength: 0.34, roughness: 0.34, metallic: 0.0
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.090, 0.100, 0.140],
+    roughness: 0.34, metallic: 0.0, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh,
+    source_10d: unwrapped.container_10d,
+    tangents: mikkt.tangents,
+    bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour,
+    normal_map: surface_pbr_set.normal,
+    orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour,
+    entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    topology: true,
+    spatial_index: true
+});
+
+// Zoological Axial + Appendicular SKL2 Biomechanical Rig
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.115, segment_mass_kg: 0.247, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.1456, segment_mass_kg: 0.182, epistemic_tier: 1, confidence_q8: 242 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.0936, segment_mass_kg: 0.065, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.0728, segment_mass_kg: 0.052, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.1248, segment_mass_kg: 0.026, epistemic_tier: 1, confidence_q8: 235 }
+    ]
+});
+
+let rig_binds = [
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", world_position_m: [0.0, 0.207, -0.0624], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_thoracic_spine", world_position_m: [0.0, 0.2392, 0.052], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", world_position_m: [0.0, 0.3128, 0.1248], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", world_position_m: [0.0, 0.368, 0.1768], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_left", world_position_m: [-0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_right", world_position_m: [0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_caudal_tail", world_position_m: [0.0, 0.161, -0.182], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+];
+
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.156, actor_group_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides"
+});
+
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.156, actor_group_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    morph_targets: [
+        {
+            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_respiratory_ribcage_expansion",
+            deltas: [
+                { vertex: 0, position_m: [0.0078, 0.0092, 0.0] },
+                { vertex: 1, position_m: [-0.0078, 0.0092, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_forage_graze_posture",
+            deltas: [
+                { vertex: 2, position_m: [0.0, -0.0368, 0.0208] },
+                { vertex: 3, position_m: [0.0, -0.0276, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_vocal_gular_call",
+            deltas: [
+                { vertex: 4, position_m: [0.0, 0.0138, 0.0104] }
+            ]
+        }
+    ]
+});
+
+let pheno_female = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 0.572, rest_height_m: 0.46, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: -0.0092, initial_spring_velocity_m_s: 0.0
+});
+let pheno_male = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 0.728, rest_height_m: 0.46, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: 0.0115, initial_spring_velocity_m_s: 0.0
+});
+
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    envelope: { length_m: [0.0001, 1.56], width_m: [0.0001, 0.78], height_m: [0.0001, 1.38], mass_kg: [1e-06, 1.95] },
+    frame_mass_kg: 0.65,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 0.65 },
+        { mesh: pheno_female.mesh, mass_kg: 0.572 },
+        { mesh: pheno_male.mesh, mass_kg: 0.728 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_locomote_and_forage", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ecopunk.org/topic/fauna_locomotion", category: "physical" },
+        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_graze_or_perch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", capability_iri: "https://ecopunk.org/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ecopunk.org/topic/herbivore_bite_impulse", category: "biological" },
+        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_acoustic_vocalization", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", capability_iri: "https://ecopunk.org/ontology/biosphere#BioacousticCall", topic_iri: "https://ecopunk.org/topic/fauna_vocalization", category: "sensing" }
+    ],
+    developmental_keyframes: [
+        { age_days: 1.0, stage: 0, crown_scale: 0.14, trunk_scale: 0.14, lai_multiplier: 0.10 },
+        { age_days: 60.0, stage: 1, crown_scale: 0.48, trunk_scale: 0.50, lai_multiplier: 0.55 },
+        { age_days: 730.0, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 },
+        { age_days: 3285.0, stage: 3, crown_scale: 0.96, trunk_scale: 0.98, lai_multiplier: 0.85 },
+        { age_days: 4000.0, stage: 4, crown_scale: 0.92, trunk_scale: 0.92, lai_multiplier: 0.05 }
+    ]
+});
+
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#foot_perch_and_foraging_sockets",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 },
+                { domain: "Vertex", cell_index: 2 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1400, max_error: 0.0078 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 450, max_error: 0.0208 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#lod2", topology: true, spatial_index: true });
+
+let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.32, 149.08], base_elevation_m: 590.0, grid_side: 16, record_mode: "strata",
+    strokes: [{ op: "smooth", x: 8.0, y: 8.0, radius: 6.5, strength: 0.25, falloff: "gaussian" }]
+});
+
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.156, -0.02, -0.312], voxel_size: 0.182, grid_dims: [3, 3, 3], epoch_s: 1732060800.0,
+    sources: [
+        { position: [0.0, 0.23, 0.0], e_amplitude: [28.0, 12.0, 18.0], wavelength_nm: 9800.0, phase: 0.0, stokes: [0.16, 0.0, 0.0] },
+        { position: [0.0, 0.345, 0.13], e_amplitude: [18.0, 8.0, 12.0], wavelength_nm: 9600.0, phase: 0.2, stokes: [0.12, 0.0, 0.0] }
+    ],
+    constitutive: { epsilon_r: 42.0, mu_r: 1.0, conductivity_s_per_m: 0.52, model: "metabolic_bioelectric_thermal_plume", label: "Corvus coronoides Vigors & Horsfield, 1827 metabolic & bioelectric EMF" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "x", slice_index: 1, width: 256, height: 256, exposure: 0.25 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "corvus-coronoides.10d", resource: eont_10d.container_10d },
+    { key: "corvus-coronoides-pbr.10d", resource: eont_10d.container_10d },
+    { key: "corvus-coronoides-skinned.10d", resource: skinned.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "corvus-coronoides-gtop.q42", resource: gtop_res.gtop },
+    { key: "corvus-coronoides-substrate.m64", resource: substrate_m64 },
+    { key: "corvus-coronoides-field.emf", resource: field_emf },
+    { key: "corvus-coronoides-call.qac", resource: fauna_call_qac },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "pelage-albedo.png", resource: surface_pbr_set.colour },
+    { key: "pelage-normal.png", resource: surface_pbr_set.normal },
+    { key: "pelage-orm.png", resource: surface_pbr_set.orm }
+] };

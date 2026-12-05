@@ -1,0 +1,117 @@
+{
+  "projection": {
+    "bounds_max": [
+      0.26159998774528503,
+      0.3959749937057495,
+      0.2687999904155731
+    ],
+    "bounds_min": [
+      -0.2630000114440918,
+      -0.004000000189989805,
+      -0.35040000081062317
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.2766984701156616,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.0007000118494033813,
+      0.1959874927997589,
+      -0.040800005197525024
+    ],
+    "colors": "canonical-SurfaceReading",
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.2766984701156616,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 6624,
+    "vertex_count": 3382,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 100560,
+    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\corvus-coronoides-20261121-020605-cda146\\corvus-coronoides.10d",
+    "sha256": "a7af7339421d604e44651ebbc2258b5b142833a546ffca6d7f1df4d1dfc7416c"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 146109,
+      "camera_distance_applied": 1.2766984701156616,
+      "camera_distance_requested": 1.2766984701156616,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.0007000118494033813,
+        0.1959874927997589,
+        -0.040800005197525024
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "f5668ea23bd203b06caa0a05fc86be547c17a7166d0c8a0930bd0ea3ffa10d05",
+      "width": 2048
+    },
+    {
+      "bytes": 163739,
+      "camera_distance_applied": 1.2766984701156616,
+      "camera_distance_requested": 1.2766984701156616,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.0007000118494033813,
+        0.1959874927997589,
+        -0.040800005197525024
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "0652e13036ad12b12808168aeaf2cd20b1738642afef95291e261604441453d7",
+      "width": 2048
+    },
+    {
+      "bytes": 133261,
+      "camera_distance_applied": 1.2766984701156616,
+      "camera_distance_requested": 1.2766984701156616,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.0007000118494033813,
+        0.1959874927997589,
+        -0.040800005197525024
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "4c71d97ad664dfd053fdf6fea692e515c1b58013da76e294ea21cda8261ee21b",
+      "width": 2048
+    }
+  ]
+}

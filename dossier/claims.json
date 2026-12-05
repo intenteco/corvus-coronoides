@@ -1,0 +1,36 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "ECO-WP-FAUNA-03",
+  "subject_id": "urn:qualia:taxon:corvus_coronoides",
+  "did": "did:q42:taxon:corvus_coronoides",
+  "scientific_name": "Corvus coronoides",
+  "common_name": "Australian Raven",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{fauna.rs,taxon_bindings.rs}.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/corvus-coronoides-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/corvus-coronoides.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/corvus-coronoides.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "territorial_call_and_throat_hackle_fan",
+    "vigilant_perch_head_cock_and_tail_flick",
+    "wing_mantle_takeoff_and_soaring_stroke",
+    "bipedal_ground_hop_and_foraging_probe"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}
