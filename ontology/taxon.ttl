@@ -21,7 +21,7 @@
 @prefix qualia: <urn:qualia:taxon:> .
 
 qualia:corvus_coronoides a dwc:Taxon , rdfs:Class , dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:corvus_coronoides> , <https://www.gbif.org/species/2482492> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:corvus_coronoides> , <https://www.gbif.org/species/2482492> ;
     dct:identifier <urn:qualia:taxon:corvus_coronoides> , <did:q42:taxon:corvus_coronoides> ;
     rdfs:label "Australian Raven"@en , "Corvus coronoides"@la ;
     dwc:kingdom "Animalia" ;

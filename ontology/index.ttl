@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:corvus-coronoides:> .
 
 qualia:corvus_coronoides a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:corvus_coronoides> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:corvus_coronoides> ;
     dct:title "Corvus coronoides (Australian Raven) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dcat:landingPage <https://github.com/intenteco/corvus-coronoides> ;

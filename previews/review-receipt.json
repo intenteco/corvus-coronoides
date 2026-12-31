@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 100560,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\corvus-coronoides-20261121-020605-cda146\\corvus-coronoides.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/corvus-coronoides-20261121-020605-cda146/corvus-coronoides.10d",
     "sha256": "a7af7339421d604e44651ebbc2258b5b142833a546ffca6d7f1df4d1dfc7416c"
   },
   "textures": {

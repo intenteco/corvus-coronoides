@@ -15,7 +15,7 @@
 - **National Authority URI:** [`https://biodiversity.org.au/afd/taxa/Corvus_coronoides`](https://biodiversity.org.au/afd/taxa/Corvus_coronoides)
 - **Custodial Country:** Wiradjuri Country, Ngarigo Country, Ngunnawal Country, Gadigal Country
 - **Habitat & Ecological Role:** Open eucalypt canopies, riparian corridors, and community commons clearings.
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{fauna.rs,taxon_bindings.rs}.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/{fauna.rs,taxon_bindings.rs}.
 
 ## 2. Authored Anatomical Parts & Multi-Clip Kinetics (`27` parts, `42` morphism calls)
 

@@ -1,8 +1,8 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology/> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/taxa/corvus-coronoides>
+<https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides>
     a ecopunk:TaxonEmbodiment ;
     dct:title "Corvus coronoides Vigors & Horsfield, 1827 (Australian Raven)" ;
     dct:creator "Timothy Charles Holborn" ;

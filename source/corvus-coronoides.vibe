@@ -68,7 +68,7 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     normal_map: surface_pbr_set.normal,
     orm_map: surface_pbr_set.orm,
     albedo: surface_maps.colour,
-    entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides",
     topology: true,
     spatial_index: true
 });
@@ -77,51 +77,51 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.115, segment_mass_kg: 0.247, epistemic_tier: 1, confidence_q8: 245 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.1456, segment_mass_kg: 0.182, epistemic_tier: 1, confidence_q8: 242 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.0936, segment_mass_kg: 0.065, epistemic_tier: 1, confidence_q8: 240 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.0728, segment_mass_kg: 0.052, epistemic_tier: 1, confidence_q8: 240 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
-        { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.1248, segment_mass_kg: 0.026, epistemic_tier: 1, confidence_q8: 235 }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.115, segment_mass_kg: 0.247, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.1456, segment_mass_kg: 0.182, epistemic_tier: 1, confidence_q8: 242 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.0936, segment_mass_kg: 0.065, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.0728, segment_mass_kg: 0.052, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.207, segment_mass_kg: 0.039, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.1248, segment_mass_kg: 0.026, epistemic_tier: 1, confidence_q8: 235 }
     ]
 });
 
 let rig_binds = [
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", world_position_m: [0.0, 0.207, -0.0624], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_thoracic_spine", world_position_m: [0.0, 0.2392, 0.052], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", world_position_m: [0.0, 0.3128, 0.1248], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", world_position_m: [0.0, 0.368, 0.1768], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_left", world_position_m: [-0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_appendage_right", world_position_m: [0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_caudal_tail", world_position_m: [0.0, 0.161, -0.182], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_pelvis_root", world_position_m: [0.0, 0.207, -0.0624], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_thoracic_spine", world_position_m: [0.0, 0.2392, 0.052], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cervical_neck", world_position_m: [0.0, 0.3128, 0.1248], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cranium_jaw", world_position_m: [0.0, 0.368, 0.1768], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_appendage_left", world_position_m: [-0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_appendage_right", world_position_m: [0.078, 0.069, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_caudal_tail", world_position_m: [0.0, 0.161, -0.182], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
 ];
 
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.156, actor_group_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides"
+    falloff_m: 0.156, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides"
 });
 
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.156, actor_group_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    falloff_m: 0.156, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides",
     morph_targets: [
         {
-            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_respiratory_ribcage_expansion",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#morph_respiratory_ribcage_expansion",
             deltas: [
                 { vertex: 0, position_m: [0.0078, 0.0092, 0.0] },
                 { vertex: 1, position_m: [-0.0078, 0.0092, 0.0] }
             ]
         },
         {
-            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_forage_graze_posture",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#morph_forage_graze_posture",
             deltas: [
                 { vertex: 2, position_m: [0.0, -0.0368, 0.0208] },
                 { vertex: 3, position_m: [0.0, -0.0276, 0.0] }
             ]
         },
         {
-            iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#morph_vocal_gular_call",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#morph_vocal_gular_call",
             deltas: [
                 { vertex: 4, position_m: [0.0, 0.0138, 0.0104] }
             ]
@@ -140,7 +140,7 @@ let pheno_male = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", 
 
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides",
     envelope: { length_m: [0.0001, 1.56], width_m: [0.0001, 0.78], height_m: [0.0001, 1.38], mass_kg: [1e-06, 1.95] },
     frame_mass_kg: 0.65,
     phenotypes: [
@@ -150,9 +150,9 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_locomote_and_forage", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ecopunk.org/topic/fauna_locomotion", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_graze_or_perch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cranium_jaw", capability_iri: "https://ecopunk.org/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ecopunk.org/topic/herbivore_bite_impulse", category: "biological" },
-        { action_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#act_acoustic_vocalization", anchor_joint_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#joint_cervical_neck", capability_iri: "https://ecopunk.org/ontology/biosphere#BioacousticCall", topic_iri: "https://ecopunk.org/topic/fauna_vocalization", category: "sensing" }
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#act_locomote_and_forage", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_pelvis_root", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ns.civics.au/ecopunk/topic/fauna_locomotion", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#act_graze_or_perch", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cranium_jaw", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ns.civics.au/ecopunk/topic/herbivore_bite_impulse", category: "biological" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#act_acoustic_vocalization", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#joint_cervical_neck", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#BioacousticCall", topic_iri: "https://ns.civics.au/ecopunk/topic/fauna_vocalization", category: "sensing" }
     ],
     developmental_keyframes: [
         { age_days: 1.0, stage: 0, crown_scale: 0.14, trunk_scale: 0.14, lai_multiplier: 0.10 },
@@ -165,11 +165,11 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#gtop",
     metric_regime: "Euclidean",
     graphs: [
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#foot_perch_and_foraging_sockets",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#foot_perch_and_foraging_sockets",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [
@@ -184,8 +184,8 @@ let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs",
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1400, max_error: 0.0078 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 450, max_error: 0.0208 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/corvus-coronoides#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/corvus-coronoides#lod2", topology: true, spatial_index: true });
 
 let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [-35.32, 149.08], base_elevation_m: 590.0, grid_side: 16, record_mode: "strata",
