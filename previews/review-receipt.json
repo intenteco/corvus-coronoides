@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1574528,
-    "path": "\\\\?\\C:\\github\\eco-intent\\corvus-coronoides\\dist\\corvus-coronoides-pbr.10d",
+    "path": "corvus-coronoides/dist/corvus-coronoides-pbr.10d",
     "sha256": "f53dbcfa60903995fbf6bccc9caa0a58dd840a063a3736d5de282a00d9ecab78"
   },
   "textures": {
     "asset_key": "outputs/corvus-coronoides-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\corvus-coronoides\\dist\\corvus-coronoides.hmc",
+    "hmc_path": "corvus-coronoides/dist/corvus-coronoides.hmc",
     "hmc_sha256": "2ec05d49b5c2d70fc45d2efdf17d7807b62275c2756b11b3d0bd8130d6bb4c08",
     "requested": 2,
     "resident": 2
